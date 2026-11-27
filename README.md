@@ -31,6 +31,8 @@ Format: 60 detik, portrait 9:16, 6 segmen × 10 detik, VO satu trek utuh (suara 
 
 ## 3. Video Afiliasi / Produk
 
+Detail link toko ada di berkas terpisah: [afiliasi.md](afiliasi.md) — konsep 1 video untuk 10 link toko.
+
 Aturan: tanpa suara, portrait 9:16 asli dari generator, kamera terkunci, resolusi final 2K (≤30 detik).
 
 | Konsep / Produk | Sudah Dibuat | Keterangan |
