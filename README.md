@@ -19,6 +19,16 @@ Format: 60 detik, portrait 9:16, 6 segmen × 10 detik, VO satu trek utuh (suara 
 | — | Bab Biologi lain (total bank 398 judul) | — | Belum diproduksi |
 | — | Kimia, Fisika, Astronomi | — | Peta bab belum dibuat |
 
+## Daftar Video Edukatif per Mata Pelajaran
+
+- [Biologi](edukasi/biologi.md) — 398 judul, 6 sudah dibuat
+- [Fisika](edukasi/fisika.md) — belum dibuat petanya
+- [Kimia](edukasi/kimia.md) — belum dibuat petanya
+- [Astronomi](edukasi/astronomi.md) — belum dibuat petanya
+- [Matematika](edukasi/matematika.md) — belum dibuat petanya
+- [Sejarah](edukasi/sejarah.md) — 2 dokumenter sudah dibuat
+- [Biografi](edukasi/biografi.md) — 1 dokumenter sudah dibuat
+
 ## 2. Video Edukatif — Uji Metode & Dokumenter
 
 | Judul | Sudah Dibuat | Keterangan |
